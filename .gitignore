@@ -1,0 +1,31 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# VS Code files
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+.cache/
+
+# Generated vector database files
+chroma/
+.chroma/
+
+# Local document-processing outputs
+processed_documents/
+uploads/
